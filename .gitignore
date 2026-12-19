@@ -1,0 +1,6 @@
+# Build artifacts (rebuild with the MPC Plugin SDK)
+build/
+dist/
+*.so
+*.dylib
+*.dll

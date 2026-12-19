@@ -1,0 +1,18 @@
+{
+  "name": "Holy Keys",
+  "manufacturer": "Bless",
+  "version": "1.0.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "BPEC",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Keys",
+  "file32": "VST/holy-keys-arm32.so",
+  "file64": "VST/holy-keys-arm64.so",
+  "description": "Holy Keys v1: original layered worship instrument - piano, warm pad, shimmer and strings with stereo reverb. Presets: Sunday Morning, Altar Call, Full Worship, Walk In Blessed.",
+  "author": "Bless",
+  "url": "",
+  "license": "MIT"
+}
