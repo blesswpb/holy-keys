@@ -2,21 +2,32 @@
 
 **A free worship instrument for Akai MPC standalone hardware, by Bless.**
 
-One plugin, four layers on every note — worship **Piano** on top, a warm
-**Pad** underneath, **Strings** swelling in, and **Shimmer** washing over it
-all through a big stereo reverb. Built for Sunday morning, altar calls, and
-every quiet moment in between. 🙏🏼
+One plugin, layers on every note — **baby grand Piano** on top, a warm
+**Pad** underneath, **Strings** swelling in, **Shimmer** washing over it,
+and a fixed-key **drone pad** humming underneath it all, through a big
+stereo reverb. Built for Sunday morning, altar calls, and every quiet
+moment in between. 🙏🏼
 
-![Holy Keys — Layers page](docs/holy-keys-ui-layers.png)
+**New in v1.1.0:** drone pads (pick any of the 12 keys, smooth crossfade
+when you change) and a brighter baby-grand piano layer that opens up with
+your touch. Updating from v1.0.0 is a folder swap — saved projects keep
+opening, and the drone starts off unless a preset turns it on.
+
+![Holy Keys — Layers and Feel pages](docs/holy-keys-ui-v110.png)
 
 ## The sound
 
-- **Piano** — warm, felt-like synthesized piano (triangle body + octave
-  partial, piano-like decay, pan follows the keyboard). Made to sit inside
-  the pad and shimmer, not to imitate a sampled grand.
+- **Piano (baby grand)** — synthesized baby-grand impression: triangle body
+  + inharmonic partials + a short hammer transient. Soft touch stays warm,
+  hard touch gets bright; low notes ring longer than high ones; pan follows
+  the keyboard (low left, high right).
 - **Pad** — two detuned saws through a dark low-pass, slow swell.
 - **Strings** — two detuned saws, brighter, gentle vibrato, slow swell.
 - **Shimmer** — sine one octave up, slowest swell, sent mostly to the reverb.
+- **Drone** — fixed-key worship drone: root + fifth + octave, detuned and
+  dark, breathing slowly. Independent of the chords you play — set the song
+  key, turn it up, play free on top. Key changes crossfade over ~1.5 s; it
+  keeps sounding while its level is up, so turn **Drone** to 0 for silence.
 
 12-voice polyphony. Sustain pedal, pitch bend, and all-notes-off supported.
 
@@ -32,13 +43,19 @@ Clean hands. The full source list is at the bottom of this page.
 | **Altar Call** | Soft and prayerful, long reverb wash |
 | **Full Worship** | Big and bright |
 | **Walk In Blessed** | Upbeat and clear |
+| **Drone + Baby Grand** | v1.1 — drone bed (55, key of C) under the baby grand |
+| **Altar Drone** | v1.1 — deep drone (70, key of C), soft piano, long wash |
+
+The drone presets start in the key of C — set your song key with the
+**Drone Key** knob on the FEEL page.
 
 ## Controls (Q-Links / touch screen)
 
 - **Page 1 — LAYERS:** Piano, Pad, Shimmer, Strings, Reverb, Brightness,
   Swell (how slowly the pad/strings/shimmer bloom in), Volume
 - **Page 2 — FEEL:** Release (how long it rings after you lift your hands),
-  Velocity (how much your touch changes the volume), Room Size, Volume
+  Velocity (how much your touch changes the volume), **Drone** (drone level,
+  down = off), **Drone Key** (all 12 keys), Room Size, Volume
 
 Touch a control on screen to grab it with the Q-Link knobs.
 
@@ -46,15 +63,16 @@ Touch a control on screen to grab it with the Q-Link knobs.
 
 - Akai MPC standalone running **MPC OS 3.10.1 or later**
   (MPC X, X SE, Live, Live II, One, One+, Key 61, Key 37, Force, Live III, XL).
-- **Tested by the owner on an MPC Key 37 running OS 3.11.0.** Other models
-  use the same package (32-bit and 64-bit builds are both included) but have
-  not been hardware-tested by us yet — reports welcome.
+- **v1.0.0 was tested by the owner on an MPC Key 37 running OS 3.11.0.**
+  v1.1.0 passed the Akai validator and host simulator; owner hardware
+  testing of v1.1.0 is in progress. Other models use the same package
+  (32-bit and 64-bit builds are both included) — reports welcome.
 - Holy Keys is an **instrument**, so it does **not** run on the MPC Sample
   (that one takes effect plugins only).
 
 ## Download & install
 
-Grab **HolyKeys-v1.0.0.zip** from the
+Grab **HolyKeys-v1.1.0.zip** from the
 [Releases](../../releases) page, then:
 
 1. **Save your project first.** External plugins are an Akai beta feature and

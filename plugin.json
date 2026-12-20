@@ -1,7 +1,7 @@
 {
   "name": "Holy Keys",
   "manufacturer": "Bless",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "sdk-version": "1.2",
   "format": "vst2",
   "kind": "instrument",
@@ -11,8 +11,8 @@
   "category": "Keys",
   "file32": "VST/holy-keys-arm32.so",
   "file64": "VST/holy-keys-arm64.so",
-  "description": "Holy Keys v1: original layered worship instrument - piano, warm pad, shimmer and strings with stereo reverb. Presets: Sunday Morning, Altar Call, Full Worship, Walk In Blessed.",
+  "description": "Holy Keys v1.1: original layered worship instrument - baby grand piano, warm pad, shimmer, strings and a fixed-key drone pad with stereo reverb. Presets: Sunday Morning, Altar Call, Full Worship, Walk In Blessed, Drone + Baby Grand, Altar Drone.",
   "author": "Bless",
-  "url": "",
+  "url": "https://github.com/blesswpb/holy-keys",
   "license": "MIT"
 }
